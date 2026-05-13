@@ -1,2 +1,4 @@
-./__pycache__
-./dataset
+/__pycache__/
+/dataset
+/best_model.pth
+/prompt
